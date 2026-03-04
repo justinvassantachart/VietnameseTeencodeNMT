@@ -1,0 +1,601 @@
+STT,Câu Teencode,Tiếng Việt,Tiếng Anh,Loại Teencode
+1,|-|0^m n4y t0^j \/uj l4'm,Hôm nay tôi vui lắm,I'm very happy today,Leet Speak
+2,|34.n đ4ng l4`m j` t|-|3'?,Bạn đang làm gì thế?,What are you doing?,Leet Speak
+3,T0^j y3^u |34.n n|-|j`u l4'm,Tôi yêu bạn nhiều lắm,I love you so much,Leet Speak
+4,( |-|0 t0^j )(jn l0^~i n|-|4',Cho tôi xin lỗi nhá,I'm sorry,Leet Speak
+5,|\/|4j g4.p l4.j n|-|3',Mai gặp lại nhé,See you tomorrow,Leet Speak
+6,₫j 4n t|-|0^j n4`0,Đi ăn thôi nào,Let's go eat,Leet Speak
+7,C4?m 0n |34.n n|-|j`u l4'|\/|,Cảm ơn bạn nhiều lắm,Thank you so much,Leet Speak
+8,|-|3.n g4.p l4.j,Hẹn gặp lại,See you soon,Leet Speak
+9,L4^u r0^`j k0 g4.p,Lâu rồi không gặp,Long time no see,Leet Speak
+10,b4n 0k k0?,Bạn ok không?,Are you ok?,Leet Speak
+11,t0^j n|-|0' |34.n n|-|j`u l4'm,Tôi nhớ bạn nhiều lắm,I miss you so much,Leet Speak
+12,|34.n l4` nh4^'t,Bạn là nhất,You are the best,Leet Speak
+13,|34.n 4n c0m c|-|ư4?,Bạn ăn cơm chưa?,Are you eating yet?,Leet Speak
+14,s40 m4` k|-|0' k|-|4n w4' v4^.y?,Sao mà khó khăn quá vậy?,Why is it so hard?,Leet Speak
+15,"đ4ng r4?n|-| n3`, đj c|-|0j k0?","Đang rảnh nè, đi chơi ko",Do you want to hangout?,Leet Speak
+16,"đ4ng l4`m |34`j, m4j t|-|j r","Đang làm bài, mai thi rồi","I'm studying, I have exam tomorrow",Leet Speak
+17,s40 v4^.y tr?,Sao vậy trời?,What the hell?,Leet Speak
+18,"đừg l0, k0 s40 đ4^u","Đừng lo, không sao đâu","Don't worry, everything will be alright",Leet Speak
+19,"C|-|4'n w4', c0' j đ3^? l4`m k0?","Chán quá, có gì để làm không?","I'm so bored, is there anything to do?",Leet Speak
+20,h1h1 vuj qu4,Hihi vui quá,"Hihi, so fun",Leet Speak
+21,t01 th1ch b4n,Tôi thích bạn,I like you,Leet Speak
+22,"c|-|j.u, k0 t|-|3^? |-|j?u n0^?j","Chịu, không thể hiểu nổi","I give up, I can't understand it.",Leet Speak
+23,đj c4f3 k0?,Đi cà phê không?,wanna go grab coffee?,Leet Speak
+24,|3u`n g|-|3 t4,Buồn ghê ta,so sad,Leet Speak
+25,s4'p x0ng c|-|ư4?,Sắp xong chưa?,Is it almost finished?,Leet Speak
+26,p|-|jm |-|4y l4'm,Phim hay lắm,The movie was great.,Leet Speak
+27,mj`n|-| t|-|4^'y r0^`j,Mình thấy rồi,I saw it,Leet Speak
+28,hj?u c|-|ư4?,Hiểu chưa?,Do you understand?,Leet Speak
+29,mj`n|-| đ4^y n3`,Mình đây nè,I'm here,Leet Speak
+30,t0^j 0k m4`,Tôi ok mà,I'm ok,Leet Speak
+31,mư4 t0 dữ v4^.y,Mưa to dữ vậy,The rain is very heavy,Leet Speak
+32,n4y 3m đ3.p l4'm,Nay em đẹp lắm,You are beautiful today,Leet Speak
+33,đ4ng xem ph1m,Đang xem phim,I'm watching movie,Leet Speak
+34,t0^j 0ff r0^`j,Tôi off rồi,I'm offline,Leet Speak
+35,m3.t qu4' tr,Mệt quá trời,So tired,Leet Speak
+36,mj`n|-| t|-|j'k v4^.y,Mình thích vậy,I like it,Leet Speak
+37,"u4?, 4j n0'j v4^.y?","Uả, ai nói vậy?","Wait, who said that?",Leet Speak
+38,t0^j k|-|0^ng bj3^'t,Tôi không biết,I don't know,Leet Speak
+39,|34.n đ4^u r0^`j?,Bạn đâu rồi?,Where are you?,Leet Speak
+40,đj |-|0.c t|-|0^j,Đi học thôi,Let's go to school,Leet Speak
+41,k0 p|-|4?j v4^.y đ4^u,Ko phải vậy đâu,It's not like that,Leet Speak
+42,đ4ng l4`m vj3^.c,Đang làm việc,I'm working,Leet Speak
+43,c|-|ư4 x0ng nữ4,Chưa xong nữa,Not finished yet,Leet Speak
+44,m4j n0'j s4u,Mai nói sau,Let's talk about it tomorrow.,Leet Speak
+45,k0 mu0^'n đ4^u,Không muốn đâu,I don't want to.,Leet Speak
+46,l4`m 0n đj,Làm ơn đi,Please,Leet Speak
+47,t0^j đ0'j r0^`j,Tôi đói rồi,I'm hungry,Leet Speak
+48,c0' gj` m0'j?,Có gì mới?,What's new?,Leet Speak
+49,l4.n|-| gh3^,Lạnh ghê,So cold,Leet Speak
+50,|-|0^m n4y đc k0?,Hôm nay được không?,How about today?,Leet Speak
+51,đừg kh0'c m4`,Đừng khóc mà,Don't cry,Leet Speak
+52,"|-|4?, dụ j?","Hả, vụ gì?","Huh, what's happened?",Leet Speak
+53,|-\3^'t tj3^`n r0^`j,Hết tiền rồi,Out of money,Leet Speak
+54,mj`n|-| đ4ng suy ng|-|j~,Mình đang suy nghĩ,,Leet Speak
+55,s40 tr0j l4.j mư4,,,Leet Speak
+56,h0^m n4`o r4?nh?,,,Leet Speak
+57,đj x3m p|-|jm k0?,,,
+58,4n n|-|j`u v4`0,,,
+59,n0' ngủ chư4?,,,
+60,mj`n|-| mún |-|0?j,,,
+61,t0^j đ4ng ch4.y dl,,,
+62,s4p tr3^~ r0^`1,,,
+63,b4.n thjk j?,,,
+64,t0^j c0' chn r0^`j,,,
+65,ch4'y nh4`,,,
+66,đ4ng đj đ4^u v4^.y?,,,
+67,l4m c4'j đ0' x0ng chư4?,,,
+68,s40 bu0^`n th3^',,,
+69,đ4ng chờ b4.n th0^j đ0'k,,,
+70,l4^u l4m r0^`j,,,
+71,mj`n|-| s3~ t0j,,,
+72,s40 k0 tr4? l0j,,,
+73,đ4ng b4^.n,,,
+74,ch4'n 0i l4` ch4'n,,,
+75,,,,
+76,,,,
+77,,,,
+78,,,,
+79,,,,
+80,,,,
+81,,,,
+82,n0 vuj gh3,,,
+83,,,,
+84,t01 đ4ng h0c,,,
+85,,,,
+86,m1h c0 đ4y,,,
+87,,,,
+88,,,,
+89,,,,
+90,c4m ơn v1 nh1u,,,
+91,,,,
+92,n4y h4y qu4,,,
+93,,,,
+94,t01 mún n0i,,,
+95,,,,
+96,m1h ng1 j,,,
+97,,,,
+98,,,,
+99,,,,
+100,,,,
+101,,,,
+102,n0 đẹ p qu4,,,
+103,,,,
+104,t01 th4y nh0,,,
+105,,,,
+106,,,,
+107,,,,
+108,,,,
+109,,,,
+110,,,,
+111,,,,
+112,ch4n gh3 lun,,,
+113,,,,
+114,n0 qu4 tr0i,,,
+115,,,,
+116,t01 h3t đ01,,,
+117,,,,
+118,m1h mún đ1,,,
+119,,,,
+120,l4m ơn nh4,,,
+121,,,,
+122,đ4ng suy ng1,,,
+123,,,,
+124,t01 c0 l0i,,,
+125,,,,
+126,m1h th1k cf,,,
+127,,,,
+128,n0 cừ n0i,,,
+129,,,,
+130,,,,
+131,,,,
+132,t01 đ4ng cười,,,
+133,,,,
+134,m1h b1 r01,,,
+135,,,,
+136,s4o k0 n0i,,,
+137,,,,
+138,đ4ng 0n b41,,,
+139,,,,
+140,l4m qu3n đ1,,,
+141,,,,
+142,t01 s3 v3,,,
+143,,,,
+144,m1h đừg kh0c,,,
+145,,,,
+146,n0i th4t đ1,,,
+147,,,,
+148,ch4n qu4 r01,,,
+149,,,,
+150,t01 c0 th4y,,,
+151,,,,
+152,m1h đ4ng r0i,,,
+153,,,,
+154,n0 s4p t0i,,,
+155,,,,
+156,t01 th4t l0ng,,,
+157,,,,
+158,m1h mún h4t,,,
+159,,,,
+160,đ4ng ng1 trư4,,,
+161,,,,
+162,s4o b4n bu0n,,,
+163,,,,
+164,n0 đ4ng c4,,,
+165,,,,
+166,t01 đ4ng ch0,,,
+167,,,,
+168,m1h c0 0k,,,
+169,,,,
+170,đừg l4m t01 bùn,,,
+171,,,,
+172,ch4y m4u đ1,,,
+173,,,,
+174,n0 c0 v3,,,
+175,,,,
+176,t01 th1k 4n v4t,,,
+177,,,,
+178,m1h c0 đ0ng k0,,,
+179,,,,
+180,đ4ng l4m g1 v4y,,,
+181,,,,
+182,s4p ng1 th0i,,,
+183,,,,
+184,n0 h1u r01,,,
+185,,,,
+186,t01 s3 c0 g4ng,,,
+187,,,,
+188,m1h đ4ng đu1,,,
+189,,,,
+190,ch4n gh3 th4t,,,
+191,,,,
+192,n0 c0 nh1u,,,
+193,,,,
+194,t01 đ4ng ch0i,,,
+195,,,,
+196,m1h th4y s4o,,,
+197,,,,
+198,đ4ng ng1 t0i,,,
+199,,,,
+200,l4m v1c m3t,,,
+201,,,,
+202,n0 đ4ng 4n,,,
+203,,,,
+204,t01 mún đc ng1,,,
+205,,,,
+206,m1h s4p đ1,,,
+207,,,,
+208,s4o kh0 h1u,,,
+209,,,,
+210,đ4ng c0 1 v1c,,,
+211,,,,
+212,ch4n 0i,,,
+213,,,,
+214,n0 đ4ng cười,,,
+215,,,,
+216,t01 c0 th3,,,
+217,,,,
+218,m1h h3t m3t,,,
+219,,,,
+220,đ4ng r4 ng04i,,,
+221,,,,
+222,l4u r01 k0 n0i,,,
+223,,,,
+224,n0 c0 th4t,,,
+225,,,,
+226,t01 đ4ng h0i,,,
+227,,,,
+228,m1h mún b1t,,,
+229,,,,
+230,s4p h3t r01,,,
+231,,,,
+232,đ4ng chờ t01,,,
+233,,,,
+234,n0 th1k l4m,,,
+235,,,,
+236,t01 mún g4p,,,
+237,,,,
+238,m1h đ4ng bùn,,,
+239,,,,
+240,s4o k0 cười,,,
+241,,,,
+242,đ4ng l4m l41,,,
+243,,,,
+244,ch4n qu4 đi,,,
+245,,,,
+246,n0 đ4ng h4t,,,
+247,,,,
+248,t01 c0 th1k,,,
+249,,,,
+250,m1h th4y đẹ p,,,
+251,,,,
+252,,,,
+253,,,,
+254,,,,
+255,,,,
+256,,,,
+257,,,,
+258,,,,
+259,,,,
+260,,,,
+261,,,,
+262,,,,
+263,,,,
+264,,,,
+265,,,,
+266,,,,
+267,,,,
+268,,,,
+269,,,,
+270,,,,
+271,,,,
+272,,,,
+273,,,,
+274,,,,
+275,,,,
+276,,,,
+277,,,,
+278,,,,
+279,,,,
+280,,,,
+281,,,,
+282,,,,
+283,,,,
+284,,,,
+285,,,,
+286,,,,
+287,,,,
+288,,,,
+289,,,,
+290,,,,
+291,,,,
+292,,,,
+293,,,,
+294,,,,
+295,,,,
+296,,,,
+297,,,,
+298,,,,
+299,,,,
+300,,,,
+301,Đừg bùn nx nka,Đừng buồn nữa nha,Don't be sad anymore,viết tắt
+302,Hnay t zui lém,Hôm nay tôi vui lắm,I'm very happy today,viết tắt
+303,Bn đag lm j thé?,Bạn đang làm gì thế?,What are you doing?,viết tắt
+304,T iu bn nhìu lém,Tôi yêu bạn nhiều lắm,I love you so much,viết tắt
+305,Cho t xloi nka,Cho tôi xin lỗi nhá,I'm sorry,viết tắt
+306,,Mai gặp lại nhé,See you tomorrow,viết tắt
+307,,Đi ăn thôi nào,Let's go eat,viết tắt
+308,Cmơn bn nhìu lém,Cảm ơn bạn nhiều lắm,Thank you so much,viết tắt
+309,,Hẹn gặp lại,See you soon,viết tắt
+310,,Lâu rồi không gặp,Long time no see,viết tắt
+311,ok ko?,Bạn ok không?,Are you ok?,viết tắt
+312,t nhớ bn nhìu lém,Tôi nhớ bạn nhiều lắm,I miss you so much,viết tắt
+313,bn là nhứt,Bạn là nhất,You are the best,viết tắt
+314,,Bạn ăn cơm chưa?,Are you eating yet?,viết tắt
+315,,Sao mà khó khăn quá vậy?,Why is it so hard?,viết tắt
+316,,"Đang rảnh nè, đi chơi ko",Do you want to hangout?,viết tắt
+317,,"Đang làm bài, mai thi rồi","I'm studying, I have exam tomorrow",viết tắt
+318,S v tr?,Sao vậy trời?,What the hell?,viết tắt
+319,,"Đừng lo, không sao đâu","Don't worry, everything will be alright",viết tắt
+320,,"Chán quá, có gì để làm không?","I'm so bored, is there anything to do?",viết tắt
+321,,Hihi vui quá,"Hihi, so fun",viết tắt
+322,,Tôi thích bạn,I like you,viết tắt
+323,,"Chịu, không thể hiểu nổi","I give up, I can't understand it.",viết tắt
+324,đi cf ko?,Đi cà phê không?,wanna go grab coffee?,viết tắt
+325,bùn ghia ta,Buồn ghê ta,so sad,viết tắt
+326,,Sắp xong chưa?,Is it almost finished?,viết tắt
+327,,Phim hay lắm,The movie was great.,viết tắt
+328,,Mình thấy rồi,I saw it,viết tắt
+329,hỉu ch,Hiểu chưa?,Do you understand?,viết tắt
+330,mik đây nèk,Mình đây nè,I'm here,viết tắt
+331,t ok màk,Tôi ok mà,I'm ok,viết tắt
+332,mưa to dữ v,Mưa to dữ vậy,The rain is very heavy,viết tắt
+333,,Nay em đẹp lắm,You are beautiful today,viết tắt
+334,,Đang xem phim,I'm watching movie,viết tắt
+335,t off r,Tôi off rồi,I'm offline,viết tắt
+336,mệt wá tr,Mệt quá trời,So tired,viết tắt
+337,mik thik v,Mình thích vậy,I like it,viết tắt
+338,"ủa, ai ns v?","Ủa, ai nói vậy?","Wait, who said that?",viết tắt
+339,T ko bít,Tôi không biết,I don't know,viết tắt
+340,Bn đâu r,Bạn đâu rồi?,Where are you?,viết tắt
+341,Đi học th,Đi học thôi,Let's go to school,viết tắt
+342,ko fải v đâu,Ko phải vậy đâu,It's not like that,viết tắt
+343,Đag lm việc,Đang làm việc,I'm working,viết tắt
+344,Ch xoq nx,Chưa xong nữa,Not finished yet,viết tắt
+345,Mai ns sau,Mai nói sau,Let's talk about it tomorrow.,viết tắt
+346,Ko mún đâu,Không muốn đâu,I don't want to.,viết tắt
+347,Lm ơn đj,Làm ơn đi,Please,viết tắt
+348,T đói r,Tôi đói rồi,I'm hungry,viết tắt
+349,Có j ms?,Có gì mới?,What's new?,viết tắt
+350,,Lạnh ghê,So cold,viết tắt
+351,Hnay đc ko?,Hôm nay được không?,How about today?,viết tắt
+352,Đừg khók màk,Đừng khóc mà,Don't cry,viết tắt
+353,"Hẳ, dụ j?","Hả, vụ gì?","Huh, what's happened?",viết tắt
+354,Hếc tìn r,Hết tiền rồi,Out of money,viết tắt
+355,,,,viết tắt
+356,,,,viết tắt
+357,,,,viết tắt
+358,,,,viết tắt
+359,,,,viết tắt
+360,,,,viết tắt
+361,,,,viết tắt
+362,,,,viết tắt
+363,,,,viết tắt
+364,,,,viết tắt
+365,,,,viết tắt
+366,,,,viết tắt
+367,,,,viết tắt
+368,,,,viết tắt
+369,,,,viết tắt
+370,,,,viết tắt
+371,,,,viết tắt
+372,,,,viết tắt
+373,,,,viết tắt
+374,,,,viết tắt
+375,,,,viết tắt
+376,,,,viết tắt
+377,,,,viết tắt
+378,,,,viết tắt
+379,,,,viết tắt
+380,,,,viết tắt
+381,,,,viết tắt
+382,,,,viết tắt
+383,,,,viết tắt
+384,,,,viết tắt
+385,,,,viết tắt
+386,,,,viết tắt
+387,,,,viết tắt
+388,,,,viết tắt
+389,,,,viết tắt
+390,,,,viết tắt
+391,,,,viết tắt
+392,,,,viết tắt
+393,,,,viết tắt
+394,,,,viết tắt
+395,,,,viết tắt
+396,,,,viết tắt
+397,,,,viết tắt
+398,,,,viết tắt
+399,,,,viết tắt
+400,,,,viết tắt
+401,,,,viết tắt
+402,,,,viết tắt
+403,,,,viết tắt
+404,,,,viết tắt
+405,,,,viết tắt
+406,,,,viết tắt
+407,,,,viết tắt
+408,,,,viết tắt
+409,,,,viết tắt
+410,,,,viết tắt
+411,,,,viết tắt
+412,,,,viết tắt
+413,,,,viết tắt
+414,,,,viết tắt
+415,,,,viết tắt
+416,,,,viết tắt
+417,,,,viết tắt
+418,,,,viết tắt
+419,,,,viết tắt
+420,,,,viết tắt
+421,,,,viết tắt
+422,,,,viết tắt
+423,,,,viết tắt
+424,,,,viết tắt
+425,,,,viết tắt
+426,,,,viết tắt
+427,,,,viết tắt
+428,,,,viết tắt
+429,,,,viết tắt
+430,,,,viết tắt
+431,,,,viết tắt
+432,,,,viết tắt
+433,,,,viết tắt
+434,,,,viết tắt
+435,,,,viết tắt
+436,,,,viết tắt
+437,,,,viết tắt
+438,,,,viết tắt
+439,,,,viết tắt
+440,,,,viết tắt
+441,,,,viết tắt
+442,,,,viết tắt
+443,,,,viết tắt
+444,,,,viết tắt
+445,,,,viết tắt
+446,,,,viết tắt
+447,,,,viết tắt
+448,,,,viết tắt
+449,,,,viết tắt
+450,,,,viết tắt
+451,,,,viết tắt
+452,,,,viết tắt
+453,,,,viết tắt
+454,,,,viết tắt
+455,,,,viết tắt
+456,,,,viết tắt
+457,,,,viết tắt
+458,,,,viết tắt
+459,,,,viết tắt
+460,,,,viết tắt
+461,,,,viết tắt
+462,,,,viết tắt
+463,,,,viết tắt
+464,,,,viết tắt
+465,,,,viết tắt
+466,,,,viết tắt
+467,,,,viết tắt
+468,,,,viết tắt
+469,,,,viết tắt
+470,,,,viết tắt
+471,,,,viết tắt
+472,,,,viết tắt
+473,,,,viết tắt
+474,,,,viết tắt
+475,,,,viết tắt
+476,,,,viết tắt
+477,,,,viết tắt
+478,,,,viết tắt
+479,,,,viết tắt
+480,,,,viết tắt
+481,,,,viết tắt
+482,,,,viết tắt
+483,,,,viết tắt
+484,,,,viết tắt
+485,,,,viết tắt
+486,,,,viết tắt
+487,,,,viết tắt
+488,,,,viết tắt
+489,,,,viết tắt
+490,,,,viết tắt
+491,,,,viết tắt
+492,,,,viết tắt
+493,,,,viết tắt
+494,,,,viết tắt
+495,,,,viết tắt
+496,,,,viết tắt
+497,,,,viết tắt
+498,,,,viết tắt
+499,,,,viết tắt
+500,,,,viết tắt
+501,,,,viết tắt
+502,,,,viết tắt
+503,,,,viết tắt
+504,,,,viết tắt
+505,,,,viết tắt
+506,,,,viết tắt
+507,,,,viết tắt
+508,,,,viết tắt
+509,,,,viết tắt
+510,,,,viết tắt
+511,,,,viết tắt
+512,,,,viết tắt
+513,,,,viết tắt
+514,,,,viết tắt
+515,,,,viết tắt
+516,,,,viết tắt
+517,,,,viết tắt
+518,,,,viết tắt
+519,,,,viết tắt
+520,,,,viết tắt
+521,,,,viết tắt
+522,,,,viết tắt
+523,,,,viết tắt
+524,,,,viết tắt
+525,,,,viết tắt
+526,,,,viết tắt
+527,,,,viết tắt
+528,,,,viết tắt
+529,,,,viết tắt
+530,,,,viết tắt
+531,,,,viết tắt
+532,,,,viết tắt
+533,,,,viết tắt
+534,,,,viết tắt
+535,,,,viết tắt
+536,,,,viết tắt
+537,,,,viết tắt
+538,,,,viết tắt
+539,,,,viết tắt
+540,,,,viết tắt
+541,,,,viết tắt
+542,,,,viết tắt
+543,,,,viết tắt
+544,,,,viết tắt
+545,,,,viết tắt
+546,,,,viết tắt
+547,,,,viết tắt
+548,,,,viết tắt
+549,,,,viết tắt
+550,,,,viết tắt
+551,,,,viết tắt
+552,,,,viết tắt
+553,,,,viết tắt
+554,,,,viết tắt
+555,,,,viết tắt
+556,,,,viết tắt
+557,,,,viết tắt
+558,,,,viết tắt
+559,,,,viết tắt
+560,,,,viết tắt
+561,,,,viết tắt
+562,,,,viết tắt
+563,,,,viết tắt
+564,,,,viết tắt
+565,,,,viết tắt
+566,,,,viết tắt
+567,,,,viết tắt
+568,,,,viết tắt
+569,,,,viết tắt
+570,,,,viết tắt
+571,,,,viết tắt
+572,,,,viết tắt
+573,,,,viết tắt
+574,,,,viết tắt
+575,,,,viết tắt
+576,,,,viết tắt
+577,,,,viết tắt
+578,,,,viết tắt
+579,,,,viết tắt
+580,,,,viết tắt
+581,,,,viết tắt
+582,,,,viết tắt
+583,,,,viết tắt
+584,,,,viết tắt
+585,,,,viết tắt
+586,,,,viết tắt
+587,,,,viết tắt
+588,,,,viết tắt
+589,,,,viết tắt
+590,,,,viết tắt
+591,,,,viết tắt
+592,,,,viết tắt
+593,,,,viết tắt
+594,,,,viết tắt
+595,,,,viết tắt
+596,,,,viết tắt
+597,,,,viết tắt
+598,,,,viết tắt
+599,,,,viết tắt
+600,,,,viết tắt

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teen Code Translator</title>
+    <style>
+        body { font-family: system-ui, sans-serif; max-width: 600px; margin: 40px auto; padding: 20px; }
+        textarea { width: 100%; height: 100px; margin-bottom: 10px; padding: 10px; }
+        button { padding: 10px 15px; margin-right: 5px; cursor: pointer; background: #007BFF; color: white; border: none; border-radius: 4px; }
+        button:disabled { background: #ccc; cursor: not-allowed; }
+        #outputBox { margin-top: 20px; padding: 15px; background: #f8f9fa; border-radius: 4px; min-height: 50px; }
+        #status { color: #dc3545; font-weight: bold; margin-bottom: 20px;}
+    </style>
+</head>
+<body>
+
+    <h2>Teen Code Translator</h2>
+    <div id="status">Model not loaded. Click "Load WebGPU Model" to begin.</div>
+
+    <button id="loadBtn">Load WebGPU Model (~1GB)</button>
+
+    <textarea id="inputText" placeholder="Enter text here..."></textarea>
+
+    <div>
+        <button class="translateBtn" data-task="1" disabled>Teen Code → English</button>
+        <button class="translateBtn" data-task="2" disabled>Teen Code → Std VN</button>
+        <button class="translateBtn" data-task="3" disabled>Std VN → Teen Code</button>
+    </div>
+
+    <div id="outputBox">
+        <strong>Result:</strong> <span id="outputText">...</span>
+    </div>
+
+    <script type="module">
+        import { pipeline, env } from 'https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.0.0/dist/transformers.min.js';
+
+        let generator;
+
+        // Load the Model into the Browser's GPU
+        document.getElementById('loadBtn').addEventListener('click', async () => {
+            const statusText = document.getElementById('status');
+            statusText.innerText = 'Downloading & Compiling Shaders into WebGPU... (May take a minute)';
+            statusText.style.color = '#ffc107';
+            const modelId = 'justinvassantachart/Viet-Teencode-Qwen2.5-WebGPU';
+            try {
+                // Initialize the pipeline targeting WebGPU
+                generator = await pipeline('text-generation', modelId, {
+                    device: 'webgpu',
+                });
+
+                statusText.innerText = 'WebGPU Model Loaded Successfully!';
+                statusText.style.color = '#28a745';
+
+                // Enable translation buttons
+                document.querySelectorAll('.translateBtn').forEach(btn => btn.disabled = false);
+            } catch (error) {
+                console.error(error);
+                statusText.innerText = 'Failed to load model. Check console for errors.';
+            }
+        });
+
+        // 3. Handle Translation Tasks
+        document.querySelectorAll('.translateBtn').forEach(button => {
+            button.addEventListener('click', async (e) => {
+                if (!generator) return;
+
+                const text = document.getElementById('inputText').value;
+                if (!text) return;
+
+                const taskChoice = e.target.getAttribute('data-task');
+                let userMsg = "";
+
+                // Route prompts based on user click
+                if (taskChoice === "1") userMsg = `Translate Vietnamese Teen Code to English: ${text}`;
+                if (taskChoice === "2") userMsg = `Translate Vietnamese Teen Code to Standard Vietnamese: ${text}`;
+                if (taskChoice === "3") userMsg = `Convert Standard Vietnamese to Teen Code: ${text}`;
+
+                // Structure messages for the ChatML template
+                const messages = [
+                    { role: "system", content: "You are a multilingual slang translator." },
+                    { role: "user", content: userMsg }
+                ];
+
+                document.getElementById('outputText').innerText = 'Translating...';
+
+                try {
+                    // Generate output
+                    const output = await generator(messages, {
+                        max_new_tokens: 50,
+                        temperature: 0.2,
+                        do_sample: true
+                    });
+
+                    // Transformers.js v3 chat templates return an array of messages; we want the last one (the assistant's reply)
+                    const finalResponse = output[0].generated_text.at(-1).content;
+                    document.getElementById('outputText').innerText = finalResponse;
+
+                } catch (error) {
+                    console.error(error);
+                    document.getElementById('outputText').innerText = 'Error generating translation.';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
